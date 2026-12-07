@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "name": "RVisio",
+            "compilerPath": "/usr/bin/riscv64-unknown-elf-gcc",
+            "compilerArgs": ["-march=rv32im_zicsr", "-mabi=ilp32"],
+            "includePath": ["${workspaceFolder}/**"],
+            "defines": ["DEBUG"],
+            "cStandard": "c11"
+        }
+    ],
+    "version": 4
+}
