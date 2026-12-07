@@ -2,7 +2,7 @@
 
 The project at the end of the lecture *Load, Run and Debug* (course *Design and Development of Embedded
 Software*, PRNS). The sources are the same as in `Materials/Toolchain`; new are the `Makefile` with two
-configurations (step 5) and the bridge `rvsim-gdb.py`, which connects GDB to the RVisio simulator.
+configurations, debug with debug symbols and release (step 5), and the bridge `rvsim-gdb.py`, which connects GDB to the RVisio simulator.
 
 | File | What it is |
 |---|---|
@@ -10,7 +10,8 @@ configurations (step 5) and the bridge `rvsim-gdb.py`, which connects GDB to the
 | `main.c` | `main`: UART init, a message (plus `debug build` in the debug configuration), then an endless echo loop |
 | `uart/uart.h`, `uart/uart.c` | UART0 driver (registers, `uart_init`, `uart_putc`, `uart_puts`, `uart_getc`) |
 | `linker.ld` | linker script: Flash 64 KB at `0x00000000`, SRAM 64 KB at `0x00010000` |
-| `Makefile` | step 5: configurations debug and release, each in its own directory |
+| `Makefile` | step 5: configurations debug (`-O0 -g -DDEBUG`, debug symbols) and release (`-O2`), each in its own directory |
+| `.gitignore` | `build/`: build outputs are not committed |
 | `rvsim-gdb.py` | bridge between GDB (TCP port 3333 on this computer) and the RVisio page in the browser |
 
 ## Build: debug and release

@@ -11,9 +11,9 @@ board *PRNS: the build process*: a RISC-V processor (RV32IM), Flash 64 KB, SRAM 
 
 | Directory | Lecture | What it contains |
 |---|---|---|
-| [`Materials/Toolchain`](Materials/Toolchain) | The build process (Toolchain) | the starting sources (`startup.s`, `main.c`, `uart/`, `linker.ld`), built by hand tool by tool; the `Makefile` is written during the lecture |
-| [`Materials/LoadRunDebug`](Materials/LoadRunDebug) | Load, Run and Debug | the same sources plus the `Makefile` with two configurations, debug and release (step 5), and the bridge `rvsim-gdb.py` that connects GDB to RVisio |
-| [`Materials/Template`](Materials/Template) | Template in VS Code | the project from LoadRunDebug plus the VS Code settings (`.vscode/`) and `.gitignore`; **the starting point for every following example** |
+| [`Materials/Toolchain`](Materials/Toolchain) | The build process (Toolchain) | the sources (`startup.s`, `main.c`, `uart/`, `linker.ld`) and the `Makefile` from the lecture (step 4, pattern rules): `make` builds `build/app.elf` |
+| [`Materials/LoadRunDebug`](Materials/LoadRunDebug) | Load, Run and Debug | the same sources, the `Makefile` with two configurations (step 5): debug with debug symbols (`build/debug`) and release (`build/release`), the bridge `rvsim-gdb.py` that connects GDB to RVisio, and `.gitignore` |
+| [`Materials/Template`](Materials/Template) | Template in VS Code | everything from LoadRunDebug plus the VS Code settings (`.vscode/`: build, debug with F5, code completion); **the starting point for every following example** |
 
 The lectures follow this order, and each directory continues where the previous one stopped:
 Toolchain → LoadRunDebug → Template. Every directory has its own `README.md` with the commands for that

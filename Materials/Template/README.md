@@ -1,7 +1,7 @@
 # Template: the starting project for every example
 
 The project at the end of the lecture *RNS Template in VS Code* (course *Design and Development of
-Embedded Software*, PRNS). It is the project from `Materials/LoadRunDebug` plus the VS Code settings in
+Embedded Software*, PRNS). It is the project from `Materials/LoadRunDebug` (the same files) plus the VS Code settings in
 `.vscode`. Every following example on the course starts as a copy of this folder.
 
 | File | What it is |
