@@ -1,4 +1,4 @@
-# RNS_Template: the starting project for every example
+# Template: the starting project for every example
 
 The project at the end of the lecture *RNS Template in VS Code* (course *Design and Development of
 Embedded Software*, PRNS). It is the project from `Materials/LoadRunDebug` plus the VS Code settings in
@@ -20,7 +20,7 @@ Needed: VS Code with the extension *C/C++* (`ms-vscode.cpptools`), the RISC-V GN
 ## A new example
 
 ```
-cp -r RNS_Template primer1
+cp -r Template primer1
 cd primer1
 code .
 ```
