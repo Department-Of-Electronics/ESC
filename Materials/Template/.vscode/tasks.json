@@ -20,6 +20,20 @@
             "type": "shell",
             "command": "make clean",
             "problemMatcher": []
+        },
+        {
+            "label": "RVisio bridge",
+            "type": "shell",
+            "command": "python3 rvsim-gdb.py ${input:rvisioCode}",
+            "isBackground": true,
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "rvisioCode",
+            "type": "promptString",
+            "description": "Code from the RVisio page (GDB server)"
         }
     ]
 }
